@@ -24,4 +24,5 @@ configurations:
       - com.vysp3r.ProtonPlus
       - com.usebottles.bottles
       - com.heroicgameslauncher.hgl
+      - io.dbeaver.DBeaverCommunity
   - scope: user # Also add Flathub user repo, but no user packages
