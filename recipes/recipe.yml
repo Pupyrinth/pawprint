@@ -15,9 +15,6 @@ modules:
   - from-file: dnf.yml
   - from-file: flatpak.yml
   - from-file: fonts.yml
-  - type: script
-    scripts:
-      - terra-packages.sh
 
   - type: files
     files:
