@@ -32,6 +32,13 @@ modules:
       NAME: Pawprint OS
       PRETTY_NAME: Pawprint OS
       LOGO: pawprint_os
+  
+  - type: kargs
+    arch: x86_64
+    kargs:
+      - quiet
+      - splash
+      # - loglevel=3
 
   - type: initramfs
 
