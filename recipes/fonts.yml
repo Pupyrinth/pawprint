@@ -6,7 +6,7 @@ fonts:
   nerd-fonts:
     - FiraCode
     - JetBrainsMono
-    #- NerdFontsSymbolsOnly
+    - NerdFontsSymbolsOnly
     - Monofur
   google-fonts:
       - Noto Emoji

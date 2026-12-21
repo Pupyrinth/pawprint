@@ -28,6 +28,7 @@ install:
     - hyfetch
     - java-25-openjdk
     - java-latest-openjdk
+    - kcalc
     - libreoffice
     - mpv
     - nodejs
@@ -63,14 +64,4 @@ install:
     - https://vencord.dev/download/vesktop/amd64/rpm
 remove:
   packages:
-    - bazaar
-    - bazzite-portal
-    - input-remapper
-    - kdeconnectd
-    - kde-connect
-    - kde-connect-libs
-    - krunner-bazaar
-    - topgrade
-    - waydroid
-    - waydroid-selinux
     # Bold Brew
