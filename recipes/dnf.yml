@@ -19,7 +19,7 @@ install:
   packages:
     - btop
     - fastfetch
-    - firefox
+    # - firefox
     - fzf
     - gamemode
     - gh
