@@ -1,13 +1,13 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 # image will be published to ghcr.io/<user>/<name>
-name: pupzite
+name: pawprint_os
 # description will be included in the image's metadata
-description: Like Bazzite, but with floppy ears 🐶
+description: A Linux distro with a little more woof 🐶
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/ublue-os/bazzite
-image-version: stable # You can pin to a specific version of Fedora as well
+base-image: ghcr.io/ublue-os/kinoite-main
+image-version: latest # You can pin to a specific version of Fedora as well
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
@@ -25,20 +25,16 @@ modules:
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
   - type: script
-    scripts:
-      - remove-some-bazzite-stuff.sh
-
-  - type: script
     snippets:
       # Make zsh the default shell
       - "useradd -D --shell /usr/bin/zsh"
 
   - type: os-release
     properties:
-      ID: pupzite
-      NAME: Pupzite
-      PRETTY_NAME: Pupzite
-      LOGO: pupzite
+      ID: pawprint_os
+      NAME: Pawprint OS
+      PRETTY_NAME: Pawprint OS
+      LOGO: pawprint_os
 
   - type: initramfs
 
