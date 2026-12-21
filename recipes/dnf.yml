@@ -28,6 +28,7 @@ install:
     - kcalc
     - libreoffice
     - mpv
+    - noctalia
     - nodejs
     - pipx
     - python3
