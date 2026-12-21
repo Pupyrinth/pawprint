@@ -47,6 +47,9 @@ install:
     - terra-release
     - terra-release-extras
     - ghostty
+    - mangowm
+    - codium
+    - steam
     # - terra-gpg-keys
     # - blockbench
     # - lact
