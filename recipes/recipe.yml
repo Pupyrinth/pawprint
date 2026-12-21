@@ -28,10 +28,10 @@ modules:
 
   - type: os-release
     properties:
-      ID: pupzite
-      NAME: Pupzite
-      PRETTY_NAME: Pupzite
-      LOGO: pupzite
+      ID: pawprint_os
+      NAME: Pawprint OS
+      PRETTY_NAME: Pawprint OS
+      LOGO: pawprint_os
 
   - type: initramfs
 

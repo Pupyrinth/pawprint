@@ -9,9 +9,6 @@ repos:
     - https://repository.mullvad.net/rpm/stable/mullvad.repo
     - https://download.opensuse.org/repositories/home:Alxhr0/Fedora_45/home:Alxhr0.repo
     # - https://pkgs.fluxer.com/rpm/fluxer.repo
-    - vscode.repo
-  keys:
-    - https://packages.microsoft.com/keys/microsoft.asc
 install:
   packages:
     - btop
@@ -43,12 +40,12 @@ install:
     - zoxide
     # --- NOT FROM FEDORA PACKAGES ---
     # STANDALONE REPO
-    - code
     - mullvad-vpn
     # - fluxer
     # TERRA
     - terra-release
     - terra-release-extras
+    - ghostty
     # - terra-gpg-keys
     # - blockbench
     # - lact
