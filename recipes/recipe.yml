@@ -6,8 +6,8 @@ name: pupzite
 description: Like Bazzite, but with floppy ears 🐶
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/ublue-os/bazzite
-image-version: stable # You can pin to a specific version of Fedora as well
+base-image: ghcr.io/ublue-os/kinoite-main
+image-version: latest # You can pin to a specific version of Fedora as well
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
@@ -20,10 +20,6 @@ modules:
     files:
       - source: system
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
-
-  - type: script
-    scripts:
-      - remove-some-bazzite-stuff.sh
 
   - type: script
     snippets:

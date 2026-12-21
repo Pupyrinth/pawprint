@@ -4,13 +4,10 @@
 type: dnf
 repos:
   cleanup: true
-  copr:
-    enable:
-      - scottames/ghostty
   files:
-    #- https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+    - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
     - https://repository.mullvad.net/rpm/stable/mullvad.repo
-    - https://download.opensuse.org/repositories/home:Alxhr0/Fedora_44/home:Alxhr0.repo
+    - https://download.opensuse.org/repositories/home:Alxhr0/Fedora_45/home:Alxhr0.repo
     # - https://pkgs.fluxer.com/rpm/fluxer.repo
     - vscode.repo
   keys:
@@ -49,8 +46,8 @@ install:
     - mullvad-vpn
     # - fluxer
     # TERRA
-    # - terra-release
-    # - terra-release-extras
+    - terra-release
+    - terra-release-extras
     # - terra-gpg-keys
     # - blockbench
     # - lact
@@ -59,8 +56,6 @@ install:
     # - protonplus
     #  ALXHR0
     - hourglass
-    # COPR
-    - ghostty
     # URLs
     #- https://pkgs.fluxer.com/desktop/stable/linux/x64/latest/rpm
     - https://github.com/Querz/mcaselector/releases/download/2.9/mcaselector-2.9-x64.rpm # https://github.com/querz/mcaselector
