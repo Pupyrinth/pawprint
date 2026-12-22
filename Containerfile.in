@@ -1,0 +1,14 @@
+FROM scratch AS ctx
+COPY breeds /breeds
+
+FROM docker.io/library/debian:unstable AS base
+
+FROM base AS system
+
+# 1. Bring in the included build file first so it doesn't overwrite your setup
+#include "gems/scripts/build.Containerfile"
+
+RUN echo 'root:test' | chpasswd
+
+LABEL containers.bootc 1
+RUN bootc container lint --no-truncate
