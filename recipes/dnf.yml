@@ -4,6 +4,8 @@
 type: dnf
 repos:
   cleanup: true
+  copr:
+    - lionheartp/Hyprland
   files:
     - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
     - https://repository.mullvad.net/rpm/stable/mullvad.repo
@@ -59,6 +61,8 @@ install:
     # - protonplus
     #  ALXHR0
     - hourglass
+    # COPR
+    - hyprland
     # URLs
     #- https://pkgs.fluxer.com/desktop/stable/linux/x64/latest/rpm
     - https://github.com/Querz/mcaselector/releases/download/2.9/mcaselector-2.9-x64.rpm # https://github.com/querz/mcaselector
