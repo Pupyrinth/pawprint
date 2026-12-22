@@ -1,14 +1,13 @@
 FROM docker.io/library/debian:unstable AS base
 
+COPY breeds/scripts/assets/package.sh /tmp/scripts/assets/package.sh
+
 COPY breeds/scripts/base/00-files.sh /tmp/scripts/base/00-files.sh
 RUN --mount=type=bind,from=ctx,source=/breeds,target=/ctx/breeds \
     bash /tmp/scripts/base/00-files.sh
 
 COPY breeds/scripts/base/00-repos.sh /tmp/scripts/base/00-repos.sh
 RUN bash /tmp/scripts/base/00-repos.sh
-
-COPY breeds/scripts/bootstrap/00-bootc.sh /tmp/scripts/bootstrap/00-bootc.sh
-RUN bash /tmp/scripts/bootstrap/00-bootc.sh
 
 COPY breeds/scripts/base/boot/00-kernel.sh /tmp/scripts/base/boot/00-kernel.sh
 RUN bash /tmp/scripts/base/boot/00-kernel.sh

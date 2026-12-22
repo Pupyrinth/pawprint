@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 
 set -ouex pipefail
+source /tmp/scripts/assets/package.sh
 
 CORE_PKGS=(
+    bootc
     btrfs-progs
     bubblewrap
     dosfstools
@@ -33,9 +35,19 @@ CORE_PKGS=(
     dialog
     uupd
     plymouth
+
+    openjdk-25-jdk
+    openjdk-25-jre
+    python3
+    python3-pip
+    pipx
+    nodejs
+    npm
+    mpv
+    zsh
 )
 
-DEBIAN_FRONTEND=noninteractive apt install -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${CORE_PKGS[@]}"
+pkgin "${CORE_PKGS[@]}"
 
 PKGS=(
     fastfetch
@@ -48,9 +60,14 @@ PKGS=(
     distrobox
     zoxide
     fd-find
+
+    fzf
+    gamemode
+    git
+    gh
 )
 
-DEBIAN_FRONTEND=noninteractive apt install -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${PKGS[@]}"
+pkgin "${PKGS[@]}"
 
 echo "Installing Pacstall."
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 set -ouex pipefail
+source /tmp/scripts/assets/package.sh
 
 PKGS=(
     linux-image-generic
@@ -16,5 +17,5 @@ PKGS=(
     amd64-microcode
 )
 
-apt install -y "${PKGS[@]}"
-apt clean -y
+pkgin "${PKGS[@]}"
+pkgclean

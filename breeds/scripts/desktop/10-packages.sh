@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 
 set -ouex pipefail
+source /tmp/scripts/assets/package.sh
 
 if dpkg -s firefox-esr &>/dev/null; then
-    DEBIAN_FRONTEND=noninteractive apt purge -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y firefox-esr
+    pkgpurge firefox-esr
 fi
 
 # Ghostty
@@ -12,7 +13,14 @@ GHOSTTY_URL=$(curl -s https://api.github.com/repos/mkasberg/ghostty-ubuntu/relea
 
 wget "$GHOSTTY_URL" -P /tmp 
 
-wget https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop_1.7.2_amd64.deb -P /tmp
+VESKTOP_LATEST_VERSION=$(curl -s https://api.github.com/repos/Vencord/Vesktop/releases/latest | jq -r .tag_name | sed 's/v//g')
+wget https://github.com/Vencord/Vesktop/releases/download/v"${VESKTOP_LATEST_VERSION}"/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb -P /tmp
+
+CODIUM_LATEST_VERSION=$(curl -s https://api.github.com/repos/VSCodium/vscodium/releases/latest | jq -r .tag_name)
+wget https://github.com/VSCodium/vscodium/releases/download/"${CODIUM_LATEST_VERSION}"/codium_"${CODIUM_LATEST_VERSION}"_amd64.deb -P /tmp
+
+MCASELECTOR_LATEST_VERSION=$(curl -s https://api.github.com/repos/Querz/mcaselector/releases/latest | jq -r .tag_name)
+wget https://github.com/Querz/mcaselector/releases/download/"${MCASELECTOR_LATEST_VERSION}"/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb -P /tmp
 
 PACKAGES=(
     steam
@@ -20,10 +28,21 @@ PACKAGES=(
     qemu-system
     kitty
     firefox
-    /tmp/vesktop_1.7.2_amd64.deb
+    /tmp/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb
     /tmp/ghostty*
+
+    gimp
+    gnome-disk-utility
+    godot
+    libreoffice
+    vlc
+    vorta
+    fluxer
+    mullvad-vpn
+    /tmp/codium_"${CODIUM_LATEST_VERSION}"_amd64.deb
+    /tmp/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb
 )
 
-DEBIAN_FRONTEND=noninteractive apt install -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${PACKAGES[@]}"
+pkgin "${PACKAGES[@]}"
 
 systemctl enable libvirtd

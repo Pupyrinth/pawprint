@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 
 set -ouex pipefail
+source /tmp/scripts/assets/package.sh
 
 # Sync repos again in case a mirror sync is in progress
-apt update
+pkgup
 
 PACKAGES=(
     kde-plasma-desktop
@@ -16,9 +17,10 @@ PACKAGES=(
     plasma-workspace-wallpapers
     ark
     plasma-widgets-addons
+    kcalc
 )
 
-DEBIAN_FRONTEND=noninteractive apt install -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${PACKAGES[@]}"
+pkgin "${PACKAGES[@]}"
 
 REMOVE_PACKAGES=(
     konqueror
@@ -26,6 +28,6 @@ REMOVE_PACKAGES=(
     kwrite
 )
 
-DEBIAN_FRONTEND=noninteractive apt remove -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${REMOVE_PACKAGES[@]}"
+pkgrm "${REMOVE_PACKAGES[@]}"
 
 systemctl enable plasmalogin

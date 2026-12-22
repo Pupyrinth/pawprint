@@ -5,7 +5,7 @@ StartLimitIntervalSec=30
 StartLimitBurst=2
 
 [Service]
-ExecStart=/usr/share/pawprint_os/scripts/setup-nix.sh
+ExecStart=/usr/share/pawprint/scripts/setup-nix.sh
 ExecStartPost=/usr/bin/systemctl disable setup-nix.service
 Type=oneshot
 
