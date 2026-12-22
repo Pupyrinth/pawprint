@@ -6,19 +6,22 @@ if dpkg -s firefox-esr &>/dev/null; then
     DEBIAN_FRONTEND=noninteractive apt purge -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y firefox-esr
 fi
 
+# Ghostty
+source /etc/os-release
+GHOSTTY_URL=$(curl -s https://api.github.com/repos/mkasberg/ghostty-ubuntu/releases/latest | grep -oP "https://github.com/mkasberg/ghostty-ubuntu/releases/download/[^\\s/]+/ghostty_[^\\s/_]+_amd64_${VERSION_CODENAME}.deb")
+
+wget "$GHOSTTY_URL" -P /tmp 
+
 wget https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop_1.7.2_amd64.deb -P /tmp
-wget https://mega.nz/linux/repo/Debian_testing/amd64/megasync-Debian_testing_amd64.deb -P /tmp
-wget https://mega.nz/linux/repo/Debian_testing/amd64/dolphin-megasync-Debian_testing_amd64.deb -P /tmp
 
 PACKAGES=(
     steam
     virt-manager
     qemu-system
     kitty
-    floorp
+    firefox
     /tmp/vesktop_1.7.2_amd64.deb
-    /tmp/megasync-Debian_testing_amd64.deb
-    /tmp/dolphin-megasync-Debian_testing_amd64.deb
+    /tmp/ghostty*
 )
 
 DEBIAN_FRONTEND=noninteractive apt install -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" -y "${PACKAGES[@]}"

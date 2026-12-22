@@ -1,0 +1,7 @@
+PRETTY_NAME="Pawprint OS"
+NAME="Pawprint"
+VERSION_CODENAME=forky
+ID=debian
+HOME_URL="https://github.com/Pupyrinth/pawprint_os"
+SUPPORT_URL="https://github.com/Pupyrinth/pawprint_os"
+BUG_REPORT_URL="https://github.com/Pupyrinth/pawprint_os/issues"

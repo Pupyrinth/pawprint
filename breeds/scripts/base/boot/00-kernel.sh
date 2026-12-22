@@ -11,6 +11,7 @@ PKGS=(
     firmware-realtek
     firmware-iwlwifi
     firmware-atheros
+    firmware-amd-graphics
     intel-microcode
     amd64-microcode
 )

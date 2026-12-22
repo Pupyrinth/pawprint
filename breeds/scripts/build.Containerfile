@@ -10,15 +10,8 @@ RUN bash /tmp/scripts/base/00-repos.sh
 COPY breeds/scripts/bootstrap/00-bootc.sh /tmp/scripts/bootstrap/00-bootc.sh
 RUN bash /tmp/scripts/bootstrap/00-bootc.sh
 
-
 COPY breeds/scripts/base/boot/00-kernel.sh /tmp/scripts/base/boot/00-kernel.sh
 RUN bash /tmp/scripts/base/boot/00-kernel.sh
-
-# COPY breeds/scripts/base/drivers/nvidia.sh /tmp/scripts/base/drivers/nvidia.sh
-# RUN bash /tmp/scripts/base/drivers/nvidia.sh
-
-COPY breeds/scripts/base/drivers/external.sh /tmp/scripts/base/drivers/external.sh
-RUN bash /tmp/scripts/base/drivers/external.sh
 
 COPY breeds/scripts/base/10-packages.sh /tmp/scripts/base/10-packages.sh
 RUN bash /tmp/scripts/base/10-packages.sh

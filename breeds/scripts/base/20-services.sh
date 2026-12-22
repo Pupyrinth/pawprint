@@ -2,12 +2,7 @@
 
 set -ouex pipefail
 
-ls -l /usr/lib/systemd/system/setup-nix.service
-
-systemctl enable NetworkManager snapd snapd.apparmor setup-nix
-
-systemctl disable getty@.service
-systemctl enable kmsconvt@.service
+systemctl enable NetworkManager setup-nix uupd.timer
 
 systemctl disable sshd
 

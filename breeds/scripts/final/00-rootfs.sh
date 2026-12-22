@@ -42,27 +42,6 @@ EOF
 
 rm -rf /boot /usr/local /srv /var /usr/lib/sysimage/log
 
-rm -rf /snap
-mkdir /snap
-
-install -Dm644 /dev/stdin /usr/lib/systemd/system/snap.mount <<'EOF'
-[Unit]
-Description=Bind mount for snapd's /snap directory
-RequiresMountsFor=/var/lib/snapd/snap
-Before=snapd.service snapd.socket
-
-[Mount]
-What=/var/lib/snapd/snap
-Where=/snap
-Type=none
-Options=bind
-
-[Install]
-WantedBy=local-fs.target
-EOF
-
-systemctl enable snap.mount
-
 mkdir -p /sysroot /boot /usr/lib/ostree /var /nix
 
 ln -sT sysroot/ostree /ostree && ln -sT var/srv /srv && ln -sT ../var/usrlocal /usr/local

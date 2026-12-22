@@ -20,7 +20,6 @@ CORE_PKGS=(
     libostree-dev
     sudo
     network-manager
-    snapd
     flatpak
     jq
     yq
@@ -30,9 +29,9 @@ CORE_PKGS=(
     vim
     curl
     gpg
-    kmscon
     just
     dialog
+    uupd
     plymouth
 )
 
