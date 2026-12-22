@@ -29,8 +29,8 @@ modules:
   - type: os-release
     properties:
       ID: pawprint_os
-      NAME: Pawprint OS
-      PRETTY_NAME: Pawprint OS
+      NAME: PawprintOS
+      PRETTY_NAME: PawprintOS
       LOGO: pawprint_os
   
   - type: kargs
