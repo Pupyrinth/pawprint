@@ -38,7 +38,7 @@ modules:
     kargs:
       - quiet
       - splash
-      # - loglevel=3
+      - loglevel=3
 
   - type: initramfs
 
