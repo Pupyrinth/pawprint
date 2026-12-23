@@ -43,6 +43,7 @@ PACKAGES=(
     /tmp/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb
     bazaar
     flatseal
+    filelight
 )
 
 pkgin "${PACKAGES[@]}"
