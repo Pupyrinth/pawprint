@@ -1,3 +1,5 @@
+# Pawprint &nbsp; [![bluebuild build badge](https://github.com/pupyrinth/pawprint/actions/workflows/build.yml/badge.svg)](https://github.com/pupyrinth/pawprint/actions/workflows/build.yml)
+
 Probably will break if you use, mainly for me.
 
 ### Install
