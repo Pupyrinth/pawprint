@@ -65,6 +65,7 @@ PKGS=(
     gamemode
     git
     gh
+    alsa-utils
 )
 
 pkgin "${PKGS[@]}"
