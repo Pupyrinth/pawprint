@@ -17,7 +17,8 @@ NERD_FONTS=(
     JetBrainsMono
 )
 
-LATEST_VERSION=$(curl -s https://api.github.com/repos/ryanoasis/nerd-fonts/releases/latest | jq -r .tag_name)
+# LATEST_VERSION=$(curl -s https://api.github.com/repos/ryanoasis/nerd-fonts/releases/latest | jq -r .tag_name)
+LATEST_VERSION=v3.5.1
 
 for font in "${NERD_FONTS[@]}"; do
     wget https://github.com/ryanoasis/nerd-fonts/releases/download/"${LATEST_VERSION}"/"${font}".tar.xz -P /tmp
