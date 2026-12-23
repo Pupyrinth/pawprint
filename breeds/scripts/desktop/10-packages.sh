@@ -41,6 +41,8 @@ PACKAGES=(
     mullvad-vpn
     /tmp/codium_"${CODIUM_LATEST_VERSION}"_amd64.deb
     /tmp/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb
+    bazaar
+    flatseal
 )
 
 pkgin "${PACKAGES[@]}"

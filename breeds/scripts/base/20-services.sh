@@ -2,7 +2,7 @@
 
 set -ouex pipefail
 
-systemctl enable NetworkManager setup-nix uupd.timer
+systemctl enable NetworkManager setup-nix uupd.timer flatpak-manager
 
 systemctl disable sshd
 

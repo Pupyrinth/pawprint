@@ -1,0 +1,13 @@
+[Unit]
+Description=Install flatpaks.
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/share/pawprint/scripts/flatpak-manager.sh
+Restart=on-failure
+RestartSec=30
+StartLimitInterval=0
+
+[Install]
+WantedBy=multi-user.target

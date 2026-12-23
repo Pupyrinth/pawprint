@@ -9,5 +9,7 @@ FROM base AS system
 
 RUN echo 'root:test' | chpasswd
 
+RUN useradd -D --shell /usr/bin/zsh
+
 LABEL containers.bootc 1
 RUN bootc container lint --no-truncate
