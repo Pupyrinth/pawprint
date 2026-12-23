@@ -10,9 +10,9 @@ fi
 # Ghostty
 source /etc/os-release
 # GHOSTTY_URL=$(curl -s https://api.github.com/repos/mkasberg/ghostty-ubuntu/releases/latest | grep -oP "https://github.com/mkasberg/ghostty-ubuntu/releases/download/[^\\s/]+/ghostty_[^\\s/_]+_amd64_${VERSION_CODENAME}.deb")
-GHOSTTY_URL=$(curl -s https://api.github.com/repos/mkasberg/ghostty-ubuntu/releases/latest | grep -oP "https://github.com/mkasberg/ghostty-ubuntu/releases/download/[^\\s/]+/ghostty_[^\\s/_]+_amd64_1.4.0-0-ppa2.deb")
+# GHOSTTY_URL=$(curl -s https://api.github.com/repos/mkasberg/ghostty-ubuntu/releases/latest | grep -oP "https://github.com/mkasberg/ghostty-ubuntu/releases/download/[^\\s/]+/ghostty_[^\\s/_]+_amd64_1.4.0-0-ppa2.deb")
 
-wget "$GHOSTTY_URL" -P /tmp 
+# wget "$GHOSTTY_URL" -P /tmp 
 
 # VESKTOP_LATEST_VERSION=$(curl -s https://api.github.com/repos/Vencord/Vesktop/releases/latest | jq -r .tag_name | sed 's/v//g')
 VESKTOP_LATEST_VERSION=1.7.3
@@ -33,7 +33,7 @@ PACKAGES=(
     kitty
     firefox
     /tmp/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb
-    /tmp/ghostty*
+    # /tmp/ghostty*
 
     gimp
     gnome-disk-utility
