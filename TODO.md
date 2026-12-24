@@ -1,5 +1,6 @@
 - [ ] User service to `post-setup` script to install things like bun, Go etc. Then disable or remove itself.
 - [ ] Replace the Debian plymouth thingy.
-- [?] Fix the logo not showing in KDE about.
+- [ ] Fix the logo not showing in KDE about.
 - [ ] Maybe remake logo?
 - [ ] Re-enable the *_LATEST_VERSION thing for the packages when Github decide to be nice.
+- [ ] Notifications for flatpak-manager
