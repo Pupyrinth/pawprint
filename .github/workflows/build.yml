@@ -22,6 +22,7 @@ concurrency:
 
 jobs:
   build_push:
+    if: ${{ !startsWith(github.event.head_commit_message, '!skip') }}
     name: Build and push image
     runs-on: ubuntu-26.04
 

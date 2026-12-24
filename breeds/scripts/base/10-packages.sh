@@ -65,6 +65,7 @@ PKGS=(
     git
     gh
     alsa-utils
+    cifs-utils
 )
 
 pkgin "${PKGS[@]}"
