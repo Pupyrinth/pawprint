@@ -17,16 +17,16 @@ source /etc/os-release
 mkdir -pv /usr/share/desktop-directories
 
 # VESKTOP_LATEST_VERSION=$(curl -s https://api.github.com/repos/Vencord/Vesktop/releases/latest | jq -r .tag_name | sed 's/v//g')
-VESKTOP_LATEST_VERSION=1.7.3
+# VESKTOP_LATEST_VERSION=1.7.3
+VESKTOP_LATEST_VERSION=$(resolve_latest_version_gh "Vencord/Vesktop" "1.7.3")
 wget https://github.com/Vencord/Vesktop/releases/download/v"${VESKTOP_LATEST_VERSION}"/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb -P /tmp
 
 # CODIUM_LATEST_VERSION=$(curl -s https://api.github.com/repos/VSCodium/vscodium/releases/latest | jq -r .tag_name)
-CODIUM_LATEST_VERSION=1.143.17232
+CODIUM_LATEST_VERSION=$(resolve_latest_version_gh "VSCodium/vscodium" "1.143.17232")
 wget https://github.com/VSCodium/vscodium/releases/download/"${CODIUM_LATEST_VERSION}"/codium_"${CODIUM_LATEST_VERSION}"_amd64.deb -P /tmp
 
 # MCASELECTOR_LATEST_VERSION=$(curl -s https://api.github.com/repos/Querz/mcaselector/releases/latest | jq -r .tag_name)
-# MCASELECTOR_LATEST_VERSION=2.9
-MCASELECTOR_LATEST_VERSION="$(resolve_latest_version_gh "Querz/mcaselector")"
+MCASELECTOR_LATEST_VERSION=$(resolve_latest_version_gh "Querz/mcaselector" "2.9")
 wget https://github.com/Querz/mcaselector/releases/download/"${MCASELECTOR_LATEST_VERSION}"/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb -P /tmp
 
 PACKAGES=(

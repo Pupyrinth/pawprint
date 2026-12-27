@@ -36,9 +36,9 @@ pkgclean() {
 
 function resolve_latest_version_gh() {
     local repo=$1
+    local fallback_version=$2
 
     local url="https://api.github.com/repos/${repo}/releases/latest"
-
     local version=""
 
     for attempt in {0..4}; do
@@ -51,7 +51,8 @@ function resolve_latest_version_gh() {
             version=$(curl -s "${url}" | jq -r .tag_name)
 
             if (( $attempt >= 3 )); then
-                return
+                version=$fallback_version
+                break
             fi
             
         done

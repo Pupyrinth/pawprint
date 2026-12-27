@@ -35,6 +35,7 @@ CORE_PKGS=(
     dialog
     uupd
     plymouth
+    plymouth-themes
 
     openjdk-25-jdk
     openjdk-25-jre
@@ -66,7 +67,6 @@ PKGS=(
     gh
     alsa-utils
     cifs-utils
-    plymouth-themes
 )
 
 pkgin "${PKGS[@]}"
