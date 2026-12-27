@@ -33,3 +33,30 @@ pkgupg() {
 pkgclean() {
     apt clean -y
 }
+
+function resolve_latest_version_gh() {
+    local repo=$1
+
+    local url="https://api.github.com/repos/${repo}/releases/latest"
+
+    local version=""
+
+    for attempt in {0..4}; do
+        version=$(curl -s "${url}" | jq -r .tag_name)
+
+        while [[ "${version}" == "null" ]]; do
+            attempt=$((attempt+1))
+            echo "Failed to get version..."
+            echo "Trying again.. ($attempt/3)"
+            version=$(curl -s "${url}" | jq -r .tag_name)
+
+            if (( $attempt >= 3 )); then
+                return
+            fi
+            
+        done
+
+        echo "${version}"
+        break
+    done
+}

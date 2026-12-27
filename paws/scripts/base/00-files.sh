@@ -2,4 +2,4 @@
 
 set -ouex pipefail
 
-cp -avf "/ctx/breeds/system_files"/. /
+cp -avf "/ctx/paws/system_files"/. /
