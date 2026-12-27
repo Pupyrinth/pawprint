@@ -66,6 +66,7 @@ PKGS=(
     gh
     alsa-utils
     cifs-utils
+    plymouth-themes
 )
 
 pkgin "${PKGS[@]}"
