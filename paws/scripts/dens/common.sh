@@ -17,8 +17,7 @@ source /etc/os-release
 mkdir -pv /usr/share/desktop-directories
 
 # VESKTOP_LATEST_VERSION=$(curl -s https://api.github.com/repos/Vencord/Vesktop/releases/latest | jq -r .tag_name | sed 's/v//g')
-# VESKTOP_LATEST_VERSION=1.7.3
-VESKTOP_LATEST_VERSION=$(resolve_latest_version_gh "Vencord/Vesktop" "1.7.3")
+VESKTOP_LATEST_VERSION=$(resolve_latest_version_gh "Vencord/Vesktop" "1.7.3" | sed 's/v//g')
 wget https://github.com/Vencord/Vesktop/releases/download/v"${VESKTOP_LATEST_VERSION}"/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb -P /tmp
 
 # CODIUM_LATEST_VERSION=$(curl -s https://api.github.com/repos/VSCodium/vscodium/releases/latest | jq -r .tag_name)
