@@ -73,6 +73,6 @@ pkgin "${PKGS[@]}"
 echo "Installing Pacstall."
 
 echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"
-pacstall -A "https://codeberg.org/Alxhr0/comet"
+pacstall -A "https://gitlab.com/Alxhr0/comet"
 
 DEBIAN_FRONTEND=noninteractive PACSTALL_DOWNLOADER=wget pacstall --quiet --nosandbox --disable-prompts -I hourglass hyfetch
