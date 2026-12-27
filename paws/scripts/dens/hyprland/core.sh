@@ -12,6 +12,7 @@ PACKAGES=(
     xdg-desktop-portal-hyprland
     hyprpolkitagent
     qt6-wayland
+    hyprland-guiutils
 
     noctalia
 )

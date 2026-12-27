@@ -26,6 +26,7 @@ REMOVE_PACKAGES=(
     konqueror
     kfind
     kwrite
+    plasma-browser-integration
 )
 
 pkgrm "${REMOVE_PACKAGES[@]}"
