@@ -28,14 +28,8 @@ RUN bash /tmp/scripts/dens/fonts.sh
 COPY paws/scripts/dens/kde/core.sh /tmp/scripts/dens/kde/core.sh
 RUN bash /tmp/scripts/dens/kde/core.sh
 
-COPY paws/scripts/dens/hyprland/core.sh /tmp/scripts/dens/hyprland/core.sh
-RUN bash /tmp/scripts/dens/hyprland/core.sh
-
-# COPY paws/scripts/dens/umbriel/core.sh /tmp/scripts/dens/umbriel/core.sh
-# RUN bash /tmp/scripts/dens/umbriel/core.sh
-
-# COPY paws/scripts/dens/sway/core.sh /tmp/scripts/dens/sway/core.sh
-# RUN bash /tmp/scripts/dens/sway/core.sh
+# COPY paws/scripts/dens/hyprland/core.sh /tmp/scripts/dens/hyprland/core.sh
+# RUN bash /tmp/scripts/dens/hyprland/core.sh
 
 COPY paws/scripts/base/boot/10-initramfs.sh /tmp/scripts/base/boot/10-initramfs.sh
 RUN bash /tmp/scripts/base/boot/10-initramfs.sh
