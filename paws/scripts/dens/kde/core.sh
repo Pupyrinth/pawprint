@@ -18,6 +18,8 @@ PACKAGES=(
     ark
     plasma-widgets-addons
     kcalc
+
+    noctalia
 )
 
 pkgin "${PACKAGES[@]}"
