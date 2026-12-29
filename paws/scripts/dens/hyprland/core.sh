@@ -15,6 +15,9 @@ PACKAGES=(
     hyprland-guiutils
 
     noctalia
+    gnome-keyring
+    libsecret
+    seahorse
 )
 
 pkgin "${PACKAGES[@]}"
