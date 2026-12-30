@@ -23,11 +23,13 @@ mkdir -pv /usr/share/desktop-directories
 wget -O /tmp/vesktop.deb https://vencord.dev/download/vesktop/amd64/deb
 
 # CODIUM_LATEST_VERSION=$(curl -s https://api.github.com/repos/VSCodium/vscodium/releases/latest | jq -r .tag_name)
-CODIUM_LATEST_VERSION=$(resolve_latest_version_gh "VSCodium/vscodium" "1.143.17232")
+# CODIUM_LATEST_VERSION=$(resolve_latest_version_gh "VSCodium/vscodium" "1.143.17232")
+CODIUM_LATEST_VERSION=1.143.17232
 wget https://github.com/VSCodium/vscodium/releases/download/"${CODIUM_LATEST_VERSION}"/codium_"${CODIUM_LATEST_VERSION}"_amd64.deb -P /tmp
 
 # MCASELECTOR_LATEST_VERSION=$(curl -s https://api.github.com/repos/Querz/mcaselector/releases/latest | jq -r .tag_name)
-MCASELECTOR_LATEST_VERSION=$(resolve_latest_version_gh "Querz/mcaselector" "2.9")
+# MCASELECTOR_LATEST_VERSION=$(resolve_latest_version_gh "Querz/mcaselector" "2.9")
+MCASELECTOR_LATEST_VERSION=2.9
 wget https://github.com/Querz/mcaselector/releases/download/"${MCASELECTOR_LATEST_VERSION}"/mcaselector-"${MCASELECTOR_LATEST_VERSION}"-x64.deb -P /tmp
 
 PACKAGES=(
