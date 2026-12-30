@@ -17,8 +17,10 @@ source /etc/os-release
 mkdir -pv /usr/share/desktop-directories
 
 # VESKTOP_LATEST_VERSION=$(curl -s https://api.github.com/repos/Vencord/Vesktop/releases/latest | jq -r .tag_name | sed 's/v//g')
-VESKTOP_LATEST_VERSION=$(resolve_latest_version_gh "Vencord/Vesktop" "1.7.3" | sed 's/v//g')
-wget https://github.com/Vencord/Vesktop/releases/download/v"${VESKTOP_LATEST_VERSION}"/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb -P /tmp
+# VESKTOP_LATEST_VERSION=$(resolve_latest_version_gh "Vencord/Vesktop" "1.7.3" | sed 's/v//g')
+# wget https://github.com/Vencord/Vesktop/releases/download/v"${VESKTOP_LATEST_VERSION}"/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb -P /tmp
+
+wget -O vesktop.deb https://vencord.dev/download/vesktop/amd64/deb -P /tmp
 
 # CODIUM_LATEST_VERSION=$(curl -s https://api.github.com/repos/VSCodium/vscodium/releases/latest | jq -r .tag_name)
 CODIUM_LATEST_VERSION=$(resolve_latest_version_gh "VSCodium/vscodium" "1.143.17232")
@@ -33,8 +35,10 @@ PACKAGES=(
     virt-manager
     qemu-system
     kitty
+    ghostty
     firefox
-    /tmp/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb
+    # /tmp/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb
+    /tmp/vesktop.deb
     # /tmp/ghostty*
 
     gimp
