@@ -1,10 +1,6 @@
 FROM scratch AS ctx
 COPY paws /paws
 
-FROM docker.io/library/debian:unstable AS base
-
-FROM base AS system
-
 #include "paws/scripts/build.Containerfile"
 
 RUN echo 'root:test' | chpasswd

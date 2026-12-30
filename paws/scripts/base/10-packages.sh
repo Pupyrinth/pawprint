@@ -83,6 +83,8 @@ REMOVE_PKGS=(
     refind
 )
 
+pkgrm "${REMOVE_PKGS[@]}"
+
 echo "Installing Pacstall."
 
 echo -e "y\n" | bash -c "$(curl -fsSL https://pacstall.dev/q/install)"
