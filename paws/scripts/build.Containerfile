@@ -1,4 +1,4 @@
-FROM docker.io/library/debian:unstable AS base
+FROM git.pika-os.com/repo-tools/docker-images/pika-base:cockatiel AS base
 
 COPY paws/scripts/assets/package.sh /tmp/scripts/assets/package.sh
 
