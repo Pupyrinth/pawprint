@@ -3,7 +3,7 @@
 set -ouex pipefail
 source /tmp/scripts/assets/package.sh
 
-# sed -i -E '/^Components:/{/contrib/!s/$/ contrib non-free non-free-firmware/}' /etc/apt/sources.list.d/debian.sources
+sed -i -E '/^Components:/{/contrib/!s/$/ contrib non-free non-free-firmware/}' /etc/apt/sources.list.d/debian.sources
 
 dpkg --add-architecture i386
 

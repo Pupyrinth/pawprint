@@ -7,20 +7,19 @@ source /tmp/scripts/assets/package.sh
 pkgup
 
 PACKAGES=(
-    pika-kde-desktop
+    kde-plasma-desktop
     dolphin
     konsole
     kate
     gwenview
     okular
-    # plasma-login-manager
-    sddm
-    sddm-theme-breeze
+    plasma-login-manager
     plasma-workspace-wallpapers
     ark
     plasma-widgets-addons
     kcalc
-    merkuro
+
+    noctalia
 )
 
 pkgin "${PACKAGES[@]}"
@@ -34,5 +33,4 @@ REMOVE_PACKAGES=(
 
 pkgrm "${REMOVE_PACKAGES[@]}"
 
-# systemctl enable plasmalogin
-systemctl enable sddm
+systemctl enable plasmalogin

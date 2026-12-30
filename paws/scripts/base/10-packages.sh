@@ -5,7 +5,6 @@ source /tmp/scripts/assets/package.sh
 
 CORE_PKGS=(
     bootc
-    pika-baseos
     btrfs-progs
     bubblewrap
     dosfstools
@@ -17,8 +16,7 @@ CORE_PKGS=(
     skopeo
     podman
     systemd
-    systemd-boot
-    systemd-boot-tools
+    systemd-boot*
     systemd-resolved
     xfsprogs
     libostree-dev
