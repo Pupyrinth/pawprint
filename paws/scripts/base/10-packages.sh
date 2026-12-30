@@ -35,7 +35,6 @@ CORE_PKGS=(
     just
     dialog
     uupd
-    spdx-licenses
     plymouth
     plymouth-themes
 
