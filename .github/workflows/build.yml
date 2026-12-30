@@ -1,5 +1,5 @@
 ---
-name: Build
+name: Build Pawprint
 on:
   pull_request:
     branches:
@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   build_push:
-    if: ${{ !startsWith(github.event.head_commit_message, '!skip') }}
+    if: ${{ !startsWith(github.event.head_commit.message, '!skip') }}
     name: Build and push image
     runs-on: ubuntu-26.04
 

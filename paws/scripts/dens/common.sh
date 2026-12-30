@@ -37,7 +37,6 @@ PACKAGES=(
     virt-manager
     qemu-system
     kitty
-    ghostty
     firefox
     # /tmp/vesktop_"${VESKTOP_LATEST_VERSION}"_amd64.deb
     /tmp/vesktop.deb

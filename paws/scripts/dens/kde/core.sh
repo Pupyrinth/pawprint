@@ -18,8 +18,7 @@ PACKAGES=(
     ark
     plasma-widgets-addons
     kcalc
-
-    noctalia
+    merkuro
 )
 
 pkgin "${PACKAGES[@]}"

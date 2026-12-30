@@ -37,7 +37,7 @@ CORE_PKGS=(
     uupd
     spdx-licenses
     plymouth
-    plymouth-theme-pika
+    plymouth-themes
 
     openjdk-25-jdk
     openjdk-25-jre
@@ -51,8 +51,6 @@ CORE_PKGS=(
 )
 
 pkgin "${CORE_PKGS[@]}"
-
-sed -i 's/pika-bgrt/spinner/g' /etc/plymouth/plymouthd.conf
 
 PKGS=(
     fastfetch
@@ -74,14 +72,6 @@ PKGS=(
 )
 
 pkgin "${PKGS[@]}"
-
-REMOVE_PKGS=(
-    pikaboot
-    # pika-undo
-    refind
-)
-
-pkgrm "${REMOVE_PKGS[@]}"
 
 echo "Installing Pacstall."
 
