@@ -79,7 +79,7 @@ pkgin "${PKGS[@]}"
 
 REMOVE_PKGS=(
     pikaboot
-    pika-undo
+    # pika-undo
     refind
 )
 
