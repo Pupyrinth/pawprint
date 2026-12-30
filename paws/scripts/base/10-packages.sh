@@ -24,6 +24,7 @@ CORE_PKGS=(
     libostree-dev
     sudo
     network-manager
+    network-manager-tui
     flatpak
     jq
     yq
@@ -36,8 +37,9 @@ CORE_PKGS=(
     just
     dialog
     uupd
+    spdx-licenses
     plymouth
-    plymouth-themes
+    plymouth-theme-pika
 
     openjdk-25-jdk
     openjdk-25-jre
@@ -51,6 +53,8 @@ CORE_PKGS=(
 )
 
 pkgin "${CORE_PKGS[@]}"
+
+sed -i 's/pika-bgrt/spinner/g' /etc/plymouth/plymouthd.conf
 
 PKGS=(
     fastfetch
@@ -72,6 +76,12 @@ PKGS=(
 )
 
 pkgin "${PKGS[@]}"
+
+REMOVE_PKGS=(
+    pikaboot
+    pika-undo
+    refind
+)
 
 echo "Installing Pacstall."
 

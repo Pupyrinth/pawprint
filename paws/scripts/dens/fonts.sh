@@ -4,7 +4,14 @@ set -ouex pipefail
 source /tmp/scripts/assets/package.sh
 
 FONTS=(
-    fonts-noto-*
+    fonts-noto-cjk
+    fonts-noto-cjk-extra
+    fonts-noto-color-emoji
+    fonts-noto-core
+    fonts-noto-extra
+    fonts-noto-ui-extra
+    fonts-noto-mono
+    fonts-noto-ui-core
     fonts-jetbrains-mono
 )
 

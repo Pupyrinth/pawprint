@@ -1,7 +1,9 @@
 PRETTY_NAME="Pawprint"
 NAME="Pawprint"
-VERSION_CODENAME=forky
-ID=debian
+VERSION_CODENAME=nest
+ID=pawprint
+ID_LIKE=debian
+DEBIAN_CODENAME=sid
 HOME_URL="https://github.com/Pupyrinth/pawprint"
 SUPPORT_URL="https://github.com/Pupyrinth/pawprint"
 BUG_REPORT_URL="https://github.com/Pupyrinth/pawprint/issues"
